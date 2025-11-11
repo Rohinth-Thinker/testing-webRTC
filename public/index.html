@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <style>
+
+        #video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        #video-grid video {
+            display: none;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div id="video-grid">
+        <video src="" id="local-vid" width="300px" height="300px" autoplay muted playsinline></video>
+        <video src="" id="remote-vid" width="300px" height="300px" autoplay playsinline></video>
+    </div>
+
+    <button id="turn-on-btn">Turn On</button>
+    <button id="make-call-btn">Make Call</button>
+
+    <script src="./script.js"></script>
+</body>
+</html>
